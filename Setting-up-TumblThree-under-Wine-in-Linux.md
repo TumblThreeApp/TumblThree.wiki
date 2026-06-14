@@ -153,3 +153,5 @@ wine TumblThree.exe
 Type `chmod u+x start_tumblthree.sh` to give it executable permissions.
 
 Then cd to the directory and type `./start_tumblthree.sh` when you want to run it.
+
+<br>This article was kindly contributed by [sfisher](https://github.com/sfisher) [[source](https://github.com/TumblThreeApp/TumblThree/discussions/679)].
